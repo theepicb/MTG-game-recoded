@@ -39,10 +39,11 @@ func create_object(setname, number, foil, posx, posy):
 	isfoil = foil
 	cardID = createID(str(setname), str(number), foil)
 	# url maker
+	if FileAccess.file_exists("res://sprites/cards/Log/" + cardID + ".png"):
+		print("card exists!")
+		pass
 	url = ("https://api.scryfall.com/cards/" + str(setname)+ "/" + str(number))
 	$"../HTTPRequest".request(url)
-	dir_contents("res://sprites/cards/")
-	
 	pass
 
 func create_object_quick(url, foil, posx, posy):
@@ -98,7 +99,7 @@ func _on_request_completed2(result, response_code, headers, body):
 			tempcard.material = shader_material
 			pass
 		add_child(tempcard)
-		image.save_png("res://sprites/cards/" + str(cardID))
+		image.save_png("res://sprites/cards/" + str(cardID) + ".png")
 		pass
 	
 	pass

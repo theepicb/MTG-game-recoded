@@ -1,17 +1,18 @@
-[gd_scene load_steps=13 format=3 uid="uid://bxe74xwn2cp0l"]
+[gd_scene load_steps=14 format=3 uid="uid://bxe74xwn2cp0l"]
 
-[ext_resource type="Script" path="res://Global.gd" id="1_0iiay"]
-[ext_resource type="Script" path="res://Achievement_handler.gd" id="1_iwyy1"]
-[ext_resource type="Script" path="res://Money_Clicker.gd" id="2_h06mc"]
-[ext_resource type="Script" path="res://Combo_Counter.gd" id="3_mjmix"]
-[ext_resource type="Script" path="res://upgrades.gd" id="4_bhogv"]
-[ext_resource type="Script" path="res://Clickscreen.gd" id="5_st0d8"]
-[ext_resource type="Script" path="res://Packs_Inventory.gd" id="7_trdbr"]
-[ext_resource type="Script" path="res://ShopButton.gd" id="8_7qweo"]
-[ext_resource type="Script" path="res://Card_Handler.gd" id="9_uw7co"]
-[ext_resource type="Script" path="res://Inventory_handler.gd" id="10_ufuvg"]
-[ext_resource type="Script" path="res://Card_Inventory.gd" id="11_w1fti"]
-[ext_resource type="Script" path="res://card_grabber.gd" id="12_vs50f"]
+[ext_resource type="Script" uid="uid://rqj7q136ah2m" path="res://Global.gd" id="1_0iiay"]
+[ext_resource type="Script" uid="uid://cjw5ora46nqlk" path="res://Achievement_handler.gd" id="1_iwyy1"]
+[ext_resource type="Script" uid="uid://b0dqy5mk3ue33" path="res://Money_Clicker.gd" id="2_h06mc"]
+[ext_resource type="Script" uid="uid://c3d55ota5q87j" path="res://Combo_Counter.gd" id="3_mjmix"]
+[ext_resource type="Script" uid="uid://d0bf42urjmjmn" path="res://upgrades.gd" id="4_bhogv"]
+[ext_resource type="Script" uid="uid://bsq4vsu7ivnat" path="res://Clickscreen.gd" id="5_st0d8"]
+[ext_resource type="Script" uid="uid://be4epjww8srtj" path="res://Packs_Inventory.gd" id="7_trdbr"]
+[ext_resource type="Script" uid="uid://cnltaw50tl0d3" path="res://ShopButton.gd" id="8_7qweo"]
+[ext_resource type="Script" uid="uid://bg5x1aw3yho1e" path="res://Card_Handler.gd" id="9_uw7co"]
+[ext_resource type="Script" uid="uid://7te4ca5ho6g7" path="res://Inventory_handler.gd" id="10_ufuvg"]
+[ext_resource type="Script" uid="uid://bn62km1xc4kyb" path="res://Card_Inventory.gd" id="11_w1fti"]
+[ext_resource type="Script" uid="uid://2gockkvh4py0" path="res://card_grabber.gd" id="12_vs50f"]
+[ext_resource type="Script" uid="uid://dg6ytgqy2b1mp" path="res://item_class.gd" id="13_6dqn4"]
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_0iiay")
@@ -76,3 +77,6 @@ script = ExtResource("12_vs50f")
 [node name="HTTPRequest" type="HTTPRequest" parent="."]
 
 [node name="HTTPRequest2" type="HTTPRequest" parent="."]
+
+[node name="item_class" type="Sprite2D" parent="."]
+script = ExtResource("13_6dqn4")

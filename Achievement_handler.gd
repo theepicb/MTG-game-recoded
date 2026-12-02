@@ -64,3 +64,17 @@ func showach(i):
 		child.queue_free()
 		pass
 	pass
+
+func _ready():
+	var test = preload("res://item_class.gd").new()
+	test.name = "mat76"
+	test.value = 5
+	if test.createTexture("res://sprites/cards/mat77.png"):
+		test.createImage(0, 0, .5)
+		add_child(test)
+		pass
+	print(get_node("mat76").get_children())
+
+			
+
+	pass

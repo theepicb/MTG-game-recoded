@@ -4,7 +4,7 @@ extends Sprite2D
 func itemPositionWithValue(key_to_check, value_to_check):
 	for i in range(Global._inv.size()):
 		var item = Global._inv[i]
-		if item.has(key_to_check) and item[key_to_check] == value_to_check:
+		if item[key_to_check] == value_to_check:
 			return i
 	return -1
 
@@ -161,8 +161,10 @@ func unicard (amount, i, set, foilchance, setName) :
 		var posx = 260 + ((i % 5) * 270)
 		var posy = 230 + (floor(i / 5) * 500)
 		# card grab request from scryfall
-		$"../Card_Grabber".create_object(setName, choice, foil, posx, posy)
-		await $"../HTTPRequest2".request_completed
+		if (get_node(setName +  str(choice)) == null):
+			$"../Card_Grabber".create_object(setName, choice, foil, posx, posy)
+			await $"../HTTPRequest2".request_completed
+		
 		# creates temp variable that will be used to add items to inventory
 		var card = checkItem(setName, foil, choice, setName)
 		# checks if item is aready in inventory, if it is adds 1 to amount owned (-1 means new card)

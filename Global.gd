@@ -51,8 +51,3 @@ var _cardFiles = []
 func _levelUp(x) :
 	
 	pass
-
-
-func _ready():
-	
-	pass
